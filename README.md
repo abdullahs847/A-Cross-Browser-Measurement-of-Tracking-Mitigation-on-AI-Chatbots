@@ -187,5 +187,3 @@ The `data/exposure_analysis/revised_analysis/` directory contains reviewed domai
 See `synthetic_marker_results_and_limitations.md` for further details about the synthetic-marker inspection.
 
 ---
-
-**Academic Research Project — Project 32102**
