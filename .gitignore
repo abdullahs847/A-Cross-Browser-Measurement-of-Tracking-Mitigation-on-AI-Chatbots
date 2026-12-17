@@ -1,0 +1,25 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+*.tmp
+*.bak
+.DS_Store
+
+# Browser profiles and authenticated sessions
+data/browser_profiles/
+
+# Raw network captures and preliminary experiment data
+data/raw_logs/
+archive/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Detailed exposure evidence (keep locally; publish aggregate findings)
+data/exposure_analysis/facebook_synthetic_marker_matches.csv
+data/exposure_analysis/third_party_marker_exposure_matrix.csv
+data/exposure_analysis/browser_marker_exposure_summary.csv
