@@ -1,0 +1,11 @@
+condition,domain,blocked_event_count
+Shields Aggressive,westus2-2.in.applicationinsights.azure.com,7
+Shields Aggressive,play.google.com,7
+Shields Standard,westus2-2.in.applicationinsights.azure.com,7
+Shields Standard,browser-intake-datadoghq.com,7
+Shields Standard,play.google.com,7
+Shields Standard,api2.amplitude.com,4
+Shields Aggressive,browser-intake-datadoghq.com,3
+Shields Aggressive,api2.amplitude.com,3
+Shields Aggressive,o4504656275570688.ingest.us.sentry.io,2
+Shields Standard,o4504656275570688.ingest.us.sentry.io,2

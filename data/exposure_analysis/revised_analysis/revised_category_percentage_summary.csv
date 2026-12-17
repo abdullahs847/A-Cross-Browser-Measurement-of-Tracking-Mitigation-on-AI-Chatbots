@@ -1,0 +1,31 @@
+condition,broad_category,request_count,total_requests,percentage
+Baseline,"Analytics, advertising and attribution",53,831,6.38
+Baseline,CDN and static resources,510,831,61.37
+Baseline,First-party application and infrastructure,196,831,23.59
+Baseline,Other external services,58,831,6.98
+Baseline,Telemetry and error reporting,12,831,1.44
+Baseline,Uncertain,2,831,0.24
+ETP Standard,"Analytics, advertising and attribution",49,1151,4.26
+ETP Standard,CDN and static resources,790,1151,68.64
+ETP Standard,First-party application and infrastructure,232,1151,20.16
+ETP Standard,Other external services,56,1151,4.87
+ETP Standard,Security reporting,6,1151,0.52
+ETP Standard,Telemetry and error reporting,16,1151,1.39
+ETP Standard,Uncertain,2,1151,0.17
+ETP Strict,"Analytics, advertising and attribution",52,1298,4.01
+ETP Strict,CDN and static resources,808,1298,62.25
+ETP Strict,First-party application and infrastructure,242,1298,18.64
+ETP Strict,Other external services,58,1298,4.47
+ETP Strict,Security reporting,120,1298,9.24
+ETP Strict,Telemetry and error reporting,16,1298,1.23
+ETP Strict,Uncertain,2,1298,0.15
+Shields Aggressive,"Analytics, advertising and attribution",3,761,0.39
+Shields Aggressive,CDN and static resources,523,761,68.73
+Shields Aggressive,First-party application and infrastructure,191,761,25.1
+Shields Aggressive,Other external services,31,761,4.07
+Shields Aggressive,Telemetry and error reporting,12,761,1.58
+Shields Standard,"Analytics, advertising and attribution",4,1086,0.37
+Shields Standard,CDN and static resources,811,1086,74.68
+Shields Standard,First-party application and infrastructure,225,1086,20.72
+Shields Standard,Other external services,29,1086,2.67
+Shields Standard,Telemetry and error reporting,16,1086,1.47

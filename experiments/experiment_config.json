@@ -1,0 +1,42 @@
+{
+    "project_id": "32102",
+    "project_name": "AI Chatbot Privacy Measurement",
+    "experiment_settings": {
+        "trials_per_combination": 1,
+        "capture_duration_seconds": 5,
+        "login_condition": "logged_in"
+    },
+    "chatbots": [
+        {
+            "name": "ChatGPT",
+            "website_url": "https://chatgpt.com"
+        },
+        {
+            "name": "Qwen Chat",
+            "website_url": "https://chat.qwen.ai"
+        },
+        {
+            "name": "Perplexity",
+            "website_url": "https://www.perplexity.ai"
+        },
+        {
+            "name": "Manus",
+            "website_url": "https://manus.im"
+        },
+        {
+            "name": "Genspark",
+            "website_url": "https://www.genspark.ai"
+        },
+        {
+            "name": "Google Gemini",
+            "website_url": "https://gemini.google.com"
+        }
+    ],
+    "privacy_analysis": {
+        "capture_request_headers": true,
+        "capture_request_payloads": true,
+        "capture_response_headers": true,
+        "capture_response_bodies": true,
+        "save_har": false
+    }
+}

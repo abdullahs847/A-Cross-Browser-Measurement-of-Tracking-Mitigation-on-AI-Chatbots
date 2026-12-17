@@ -1,0 +1,197 @@
+condition,chatbot,domain_or_scheme,request_count,domain,category,classification_note,broad_category
+Baseline,chatgpt,chatgpt.com,35,chatgpt.com,First-party application,ChatGPT service domain,First-party application and infrastructure
+Baseline,genspark,analytics.google.com,3,analytics.google.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+Baseline,genspark,analytics.tiktok.com,2,analytics.tiktok.com,Analytics / advertising,TikTok analytics endpoint,"Analytics, advertising and attribution"
+Baseline,genspark,bat.bing.com,13,bat.bing.com,Analytics / advertising,Microsoft/Bing tracking endpoint,"Analytics, advertising and attribution"
+Baseline,genspark,cdn-static.genspark.ai,454,cdn-static.genspark.ai,First-party CDN,Genspark static content,CDN and static resources
+Baseline,genspark,mpc-pilot-3-s6uit34pua-ew.a.run.app,2,mpc-pilot-3-s6uit34pua-ew.a.run.app,Other / uncertain,Google Cloud Run hostname; function unverified,Uncertain
+Baseline,genspark,pixels.spotify.com,2,pixels.spotify.com,Analytics / advertising,Spotify pixel endpoint; exact use unverified,"Analytics, advertising and attribution"
+Baseline,genspark,px.ads.linkedin.com,12,px.ads.linkedin.com,Advertising / analytics,LinkedIn Insight endpoint,"Analytics, advertising and attribution"
+Baseline,genspark,t.genspark.ai,9,t.genspark.ai,Platform-associated service,Genspark-associated subdomain; exact function unverified.,First-party application and infrastructure
+Baseline,genspark,westus2-2.in.applicationinsights.azure.com,7,westus2-2.in.applicationinsights.azure.com,Telemetry / monitoring,Azure Application Insights,Telemetry and error reporting
+Baseline,genspark,www.facebook.com,2,www.facebook.com,Advertising / tracking,Meta endpoint; /tr/ POST requests observed in Manus captures; exact data use unverified.,"Analytics, advertising and attribution"
+Baseline,genspark,www.genspark.ai,33,www.genspark.ai,First-party application,Genspark service,First-party application and infrastructure
+Baseline,genspark,www.google.com,14,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+Baseline,genspark,www.google.com.pk,6,www.google.com.pk,Google service infrastructure,Exact function unverified,Other external services
+Baseline,google_gemini,analytics.google.com,1,analytics.google.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+Baseline,google_gemini,gemini.google.com,8,gemini.google.com,First-party application,Google Gemini,First-party application and infrastructure
+Baseline,google_gemini,gemini.gstatic.com,5,gemini.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Baseline,google_gemini,geminiweb-pa.clients6.google.com,7,geminiweb-pa.clients6.google.com,Google service infrastructure,Exact function unverified,Other external services
+Baseline,google_gemini,googleads.g.doubleclick.net,2,googleads.g.doubleclick.net,Advertising,Google advertising infrastructure,"Analytics, advertising and attribution"
+Baseline,google_gemini,play.google.com,11,play.google.com,Google service,Exact function in this experiment unverified,Other external services
+Baseline,google_gemini,www.google-analytics.com,4,www.google-analytics.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+Baseline,google_gemini,www.google.com,3,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+Baseline,google_gemini,www.google.com.pk,3,www.google.com.pk,Google service infrastructure,Exact function unverified,Other external services
+Baseline,google_gemini,www.googleadservices.com,4,www.googleadservices.com,Advertising,Google advertising services,"Analytics, advertising and attribution"
+Baseline,google_gemini,www.googletagmanager.com,2,www.googletagmanager.com,Tag management,Google Tag Manager,"Analytics, advertising and attribution"
+Baseline,manus,api.manus.im,21,api.manus.im,First-party application,Manus API,First-party application and infrastructure
+Baseline,manus,api2.amplitude.com,3,api2.amplitude.com,Analytics,Amplitude analytics API,"Analytics, advertising and attribution"
+Baseline,manus,assets.manuscdn.com,2,assets.manuscdn.com,First-party CDN,Manus assets,CDN and static resources
+Baseline,manus,o4504656275570688.ingest.us.sentry.io,2,o4504656275570688.ingest.us.sentry.io,Error reporting,Sentry ingestion endpoint,Telemetry and error reporting
+Baseline,manus,www.facebook.com,1,www.facebook.com,Advertising / tracking,Meta endpoint; /tr/ POST requests observed in Manus captures; exact data use unverified.,"Analytics, advertising and attribution"
+Baseline,perplexity,browser-intake-datadoghq.com,3,browser-intake-datadoghq.com,Telemetry / monitoring,Datadog browser intake,Telemetry and error reporting
+Baseline,perplexity,frontend-cdn.perplexity.ai,1,frontend-cdn.perplexity.ai,First-party CDN,Perplexity frontend resources,CDN and static resources
+Baseline,perplexity,pplx-next-static-public.perplexity.ai,11,pplx-next-static-public.perplexity.ai,First-party CDN,Perplexity static resources,CDN and static resources
+Baseline,perplexity,sdk-api-v1.singular.net,1,sdk-api-v1.singular.net,Analytics / attribution,Singular SDK endpoint,"Analytics, advertising and attribution"
+Baseline,perplexity,t0.gstatic.com,5,t0.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Baseline,perplexity,t1.gstatic.com,3,t1.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Baseline,perplexity,t2.gstatic.com,4,t2.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Baseline,perplexity,t3.gstatic.com,1,t3.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Baseline,perplexity,www.google.com,13,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+Baseline,perplexity,www.perplexity.ai,43,www.perplexity.ai,First-party application,Perplexity service,First-party application and infrastructure
+Baseline,qwen_chat,analytics.google.com,1,analytics.google.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+Baseline,qwen_chat,aplus.qwen.ai,37,aplus.qwen.ai,Platform-associated service,Qwen-associated subdomain; exact function unverified.,First-party application and infrastructure
+Baseline,qwen_chat,chat.qwen.ai,10,chat.qwen.ai,First-party application,Qwen Chat service,First-party application and infrastructure
+Baseline,qwen_chat,g.alicdn.com,24,g.alicdn.com,CDN / static resources,Alibaba CDN,CDN and static resources
+Baseline,qwen_chat,www.google.com.pk,1,www.google.com.pk,Google service infrastructure,Exact function unverified,Other external services
+ETP Standard,chatgpt,chatgpt.com,70,chatgpt.com,First-party application,ChatGPT service domain,First-party application and infrastructure
+ETP Standard,genspark,analytics.google.com,3,analytics.google.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+ETP Standard,genspark,analytics.tiktok.com,2,analytics.tiktok.com,Analytics / advertising,TikTok analytics endpoint,"Analytics, advertising and attribution"
+ETP Standard,genspark,bat.bing.com,12,bat.bing.com,Analytics / advertising,Microsoft/Bing tracking endpoint,"Analytics, advertising and attribution"
+ETP Standard,genspark,cdn-static.genspark.ai,447,cdn-static.genspark.ai,First-party CDN,Genspark static content,CDN and static resources
+ETP Standard,genspark,csp-reporting.cloudflare.com,6,csp-reporting.cloudflare.com,Security reporting,CSP reporting endpoint,Security reporting
+ETP Standard,genspark,mpc-pilot-3-s6uit34pua-ew.a.run.app,2,mpc-pilot-3-s6uit34pua-ew.a.run.app,Other / uncertain,Google Cloud Run hostname; function unverified,Uncertain
+ETP Standard,genspark,pixels.spotify.com,2,pixels.spotify.com,Analytics / advertising,Spotify pixel endpoint; exact use unverified,"Analytics, advertising and attribution"
+ETP Standard,genspark,px.ads.linkedin.com,12,px.ads.linkedin.com,Advertising / analytics,LinkedIn Insight endpoint,"Analytics, advertising and attribution"
+ETP Standard,genspark,t.genspark.ai,9,t.genspark.ai,Platform-associated service,Genspark-associated subdomain; exact function unverified.,First-party application and infrastructure
+ETP Standard,genspark,westus2-2.in.applicationinsights.azure.com,7,westus2-2.in.applicationinsights.azure.com,Telemetry / monitoring,Azure Application Insights,Telemetry and error reporting
+ETP Standard,genspark,www.facebook.com,2,www.facebook.com,Advertising / tracking,Meta endpoint; /tr/ POST requests observed in Manus captures; exact data use unverified.,"Analytics, advertising and attribution"
+ETP Standard,genspark,www.genspark.ai,36,www.genspark.ai,First-party application,Genspark service,First-party application and infrastructure
+ETP Standard,genspark,www.google.com,14,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+ETP Standard,genspark,www.google.com.pk,6,www.google.com.pk,Google service infrastructure,Exact function unverified,Other external services
+ETP Standard,google_gemini,analytics.google.com,1,analytics.google.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+ETP Standard,google_gemini,fonts.gstatic.com,1,fonts.gstatic.com,Google static resources,Google Fonts resources,CDN and static resources
+ETP Standard,google_gemini,gemini.google.com,8,gemini.google.com,First-party application,Google Gemini,First-party application and infrastructure
+ETP Standard,google_gemini,gemini.gstatic.com,5,gemini.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+ETP Standard,google_gemini,geminiweb-pa.clients6.google.com,5,geminiweb-pa.clients6.google.com,Google service infrastructure,Exact function unverified,Other external services
+ETP Standard,google_gemini,googleads.g.doubleclick.net,2,googleads.g.doubleclick.net,Advertising,Google advertising infrastructure,"Analytics, advertising and attribution"
+ETP Standard,google_gemini,play.google.com,8,play.google.com,Google service,Exact function in this experiment unverified,Other external services
+ETP Standard,google_gemini,www.google-analytics.com,4,www.google-analytics.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+ETP Standard,google_gemini,www.google.com,7,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+ETP Standard,google_gemini,www.google.com.pk,3,www.google.com.pk,Google service infrastructure,Exact function unverified,Other external services
+ETP Standard,google_gemini,www.googletagmanager.com,2,www.googletagmanager.com,Tag management,Google Tag Manager,"Analytics, advertising and attribution"
+ETP Standard,manus,api.manus.im,19,api.manus.im,First-party application,Manus API,First-party application and infrastructure
+ETP Standard,manus,api2.amplitude.com,3,api2.amplitude.com,Analytics,Amplitude analytics API,"Analytics, advertising and attribution"
+ETP Standard,manus,assets.manuscdn.com,2,assets.manuscdn.com,First-party CDN,Manus assets,CDN and static resources
+ETP Standard,manus,o4504656275570688.ingest.us.sentry.io,2,o4504656275570688.ingest.us.sentry.io,Error reporting,Sentry ingestion endpoint,Telemetry and error reporting
+ETP Standard,manus,www.facebook.com,1,www.facebook.com,Advertising / tracking,Meta endpoint; /tr/ POST requests observed in Manus captures; exact data use unverified.,"Analytics, advertising and attribution"
+ETP Standard,perplexity,browser-intake-datadoghq.com,7,browser-intake-datadoghq.com,Telemetry / monitoring,Datadog browser intake,Telemetry and error reporting
+ETP Standard,perplexity,frontend-cdn.perplexity.ai,1,frontend-cdn.perplexity.ai,First-party CDN,Perplexity frontend resources,CDN and static resources
+ETP Standard,perplexity,pplx-next-static-public.perplexity.ai,298,pplx-next-static-public.perplexity.ai,First-party CDN,Perplexity static resources,CDN and static resources
+ETP Standard,perplexity,sdk-api-v1.singular.net,2,sdk-api-v1.singular.net,Analytics / attribution,Singular SDK endpoint,"Analytics, advertising and attribution"
+ETP Standard,perplexity,t1.gstatic.com,3,t1.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+ETP Standard,perplexity,t2.gstatic.com,4,t2.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+ETP Standard,perplexity,t3.gstatic.com,5,t3.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+ETP Standard,perplexity,www.google.com,12,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+ETP Standard,perplexity,www.perplexity.ai,45,www.perplexity.ai,First-party application,Perplexity service,First-party application and infrastructure
+ETP Standard,qwen_chat,analytics.google.com,1,analytics.google.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+ETP Standard,qwen_chat,aplus.qwen.ai,35,aplus.qwen.ai,Platform-associated service,Qwen-associated subdomain; exact function unverified.,First-party application and infrastructure
+ETP Standard,qwen_chat,chat.qwen.ai,10,chat.qwen.ai,First-party application,Qwen Chat service,First-party application and infrastructure
+ETP Standard,qwen_chat,g.alicdn.com,24,g.alicdn.com,CDN / static resources,Alibaba CDN,CDN and static resources
+ETP Standard,qwen_chat,www.google.com.pk,1,www.google.com.pk,Google service infrastructure,Exact function unverified,Other external services
+ETP Strict,chatgpt,chatgpt.com,70,chatgpt.com,First-party application,ChatGPT service domain,First-party application and infrastructure
+ETP Strict,genspark,analytics.google.com,3,analytics.google.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+ETP Strict,genspark,analytics.tiktok.com,2,analytics.tiktok.com,Analytics / advertising,TikTok analytics endpoint,"Analytics, advertising and attribution"
+ETP Strict,genspark,bat.bing.com,14,bat.bing.com,Analytics / advertising,Microsoft/Bing tracking endpoint,"Analytics, advertising and attribution"
+ETP Strict,genspark,cdn-static.genspark.ai,454,cdn-static.genspark.ai,First-party CDN,Genspark static content,CDN and static resources
+ETP Strict,genspark,csp-reporting.cloudflare.com,120,csp-reporting.cloudflare.com,Security reporting,CSP reporting endpoint,Security reporting
+ETP Strict,genspark,mpc-pilot-3-s6uit34pua-ew.a.run.app,2,mpc-pilot-3-s6uit34pua-ew.a.run.app,Other / uncertain,Google Cloud Run hostname; function unverified,Uncertain
+ETP Strict,genspark,pixels.spotify.com,2,pixels.spotify.com,Analytics / advertising,Spotify pixel endpoint; exact use unverified,"Analytics, advertising and attribution"
+ETP Strict,genspark,px.ads.linkedin.com,12,px.ads.linkedin.com,Advertising / analytics,LinkedIn Insight endpoint,"Analytics, advertising and attribution"
+ETP Strict,genspark,t.genspark.ai,9,t.genspark.ai,Platform-associated service,Genspark-associated subdomain; exact function unverified.,First-party application and infrastructure
+ETP Strict,genspark,westus2-2.in.applicationinsights.azure.com,8,westus2-2.in.applicationinsights.azure.com,Telemetry / monitoring,Azure Application Insights,Telemetry and error reporting
+ETP Strict,genspark,www.facebook.com,2,www.facebook.com,Advertising / tracking,Meta endpoint; /tr/ POST requests observed in Manus captures; exact data use unverified.,"Analytics, advertising and attribution"
+ETP Strict,genspark,www.genspark.ai,36,www.genspark.ai,First-party application,Genspark service,First-party application and infrastructure
+ETP Strict,genspark,www.google.com,14,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+ETP Strict,genspark,www.google.com.pk,6,www.google.com.pk,Google service infrastructure,Exact function unverified,Other external services
+ETP Strict,google_gemini,analytics.google.com,1,analytics.google.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+ETP Strict,google_gemini,fonts.gstatic.com,1,fonts.gstatic.com,Google static resources,Google Fonts resources,CDN and static resources
+ETP Strict,google_gemini,gemini.google.com,11,gemini.google.com,First-party application,Google Gemini,First-party application and infrastructure
+ETP Strict,google_gemini,gemini.gstatic.com,5,gemini.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+ETP Strict,google_gemini,geminiweb-pa.clients6.google.com,6,geminiweb-pa.clients6.google.com,Google service infrastructure,Exact function unverified,Other external services
+ETP Strict,google_gemini,googleads.g.doubleclick.net,2,googleads.g.doubleclick.net,Advertising,Google advertising infrastructure,"Analytics, advertising and attribution"
+ETP Strict,google_gemini,play.google.com,10,play.google.com,Google service,Exact function in this experiment unverified,Other external services
+ETP Strict,google_gemini,www.google-analytics.com,3,www.google-analytics.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+ETP Strict,google_gemini,www.google.com,6,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+ETP Strict,google_gemini,www.google.com.pk,3,www.google.com.pk,Google service infrastructure,Exact function unverified,Other external services
+ETP Strict,google_gemini,www.googletagmanager.com,2,www.googletagmanager.com,Tag management,Google Tag Manager,"Analytics, advertising and attribution"
+ETP Strict,manus,api.manus.im,24,api.manus.im,First-party application,Manus API,First-party application and infrastructure
+ETP Strict,manus,api2.amplitude.com,5,api2.amplitude.com,Analytics,Amplitude analytics API,"Analytics, advertising and attribution"
+ETP Strict,manus,assets.manuscdn.com,7,assets.manuscdn.com,First-party CDN,Manus assets,CDN and static resources
+ETP Strict,manus,files.manuscdn.com,5,files.manuscdn.com,First-party CDN,Manus file resources,CDN and static resources
+ETP Strict,manus,o4504656275570688.ingest.us.sentry.io,2,o4504656275570688.ingest.us.sentry.io,Error reporting,Sentry ingestion endpoint,Telemetry and error reporting
+ETP Strict,manus,private-us-east-1.manuscdn.com,1,private-us-east-1.manuscdn.com,First-party CDN,Manus CDN subdomain,CDN and static resources
+ETP Strict,manus,www.facebook.com,1,www.facebook.com,Advertising / tracking,Meta endpoint; /tr/ POST requests observed in Manus captures; exact data use unverified.,"Analytics, advertising and attribution"
+ETP Strict,perplexity,browser-intake-datadoghq.com,6,browser-intake-datadoghq.com,Telemetry / monitoring,Datadog browser intake,Telemetry and error reporting
+ETP Strict,perplexity,frontend-cdn.perplexity.ai,1,frontend-cdn.perplexity.ai,First-party CDN,Perplexity frontend resources,CDN and static resources
+ETP Strict,perplexity,pplx-next-static-public.perplexity.ai,298,pplx-next-static-public.perplexity.ai,First-party CDN,Perplexity static resources,CDN and static resources
+ETP Strict,perplexity,sdk-api-v1.singular.net,2,sdk-api-v1.singular.net,Analytics / attribution,Singular SDK endpoint,"Analytics, advertising and attribution"
+ETP Strict,perplexity,t0.gstatic.com,2,t0.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+ETP Strict,perplexity,t1.gstatic.com,5,t1.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+ETP Strict,perplexity,t2.gstatic.com,2,t2.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+ETP Strict,perplexity,t3.gstatic.com,3,t3.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+ETP Strict,perplexity,www.google.com,12,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+ETP Strict,perplexity,www.perplexity.ai,48,www.perplexity.ai,First-party application,Perplexity service,First-party application and infrastructure
+ETP Strict,qwen_chat,analytics.google.com,1,analytics.google.com,Analytics,Google Analytics endpoint,"Analytics, advertising and attribution"
+ETP Strict,qwen_chat,aplus.qwen.ai,34,aplus.qwen.ai,Platform-associated service,Qwen-associated subdomain; exact function unverified.,First-party application and infrastructure
+ETP Strict,qwen_chat,chat.qwen.ai,10,chat.qwen.ai,First-party application,Qwen Chat service,First-party application and infrastructure
+ETP Strict,qwen_chat,g.alicdn.com,24,g.alicdn.com,CDN / static resources,Alibaba CDN,CDN and static resources
+ETP Strict,qwen_chat,www.google.com.pk,1,www.google.com.pk,Google service infrastructure,Exact function unverified,Other external services
+Shields Standard,chatgpt,chatgpt.com,71,chatgpt.com,First-party application,ChatGPT service domain,First-party application and infrastructure
+Shields Standard,genspark,cdn-static.genspark.ai,454,cdn-static.genspark.ai,First-party CDN,Genspark static content,CDN and static resources
+Shields Standard,genspark,westus2-2.in.applicationinsights.azure.com,7,westus2-2.in.applicationinsights.azure.com,Telemetry / monitoring,Azure Application Insights,Telemetry and error reporting
+Shields Standard,genspark,www.genspark.ai,32,www.genspark.ai,First-party application,Genspark service,First-party application and infrastructure
+Shields Standard,genspark,www.google.com,5,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+Shields Standard,genspark,www.gstatic.com,4,www.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Standard,google_gemini,gemini.google.com,8,gemini.google.com,First-party application,Google Gemini,First-party application and infrastructure
+Shields Standard,google_gemini,gemini.gstatic.com,5,gemini.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Standard,google_gemini,geminiweb-pa.clients6.google.com,5,geminiweb-pa.clients6.google.com,Google service infrastructure,Exact function unverified,Other external services
+Shields Standard,google_gemini,play.google.com,7,play.google.com,Google service,Exact function in this experiment unverified,Other external services
+Shields Standard,manus,[LOCAL: blob],1,,Local browser resource,,
+Shields Standard,manus,api.manus.im,24,api.manus.im,First-party application,Manus API,First-party application and infrastructure
+Shields Standard,manus,api2.amplitude.com,4,api2.amplitude.com,Analytics,Amplitude analytics API,"Analytics, advertising and attribution"
+Shields Standard,manus,assets.manuscdn.com,7,assets.manuscdn.com,First-party CDN,Manus assets,CDN and static resources
+Shields Standard,manus,files.manuscdn.com,5,files.manuscdn.com,First-party CDN,Manus file resources,CDN and static resources
+Shields Standard,manus,o4504656275570688.ingest.us.sentry.io,2,o4504656275570688.ingest.us.sentry.io,Error reporting,Sentry ingestion endpoint,Telemetry and error reporting
+Shields Standard,manus,private-us-east-1.manuscdn.com,1,private-us-east-1.manuscdn.com,First-party CDN,Manus CDN subdomain,CDN and static resources
+Shields Standard,perplexity,browser-intake-datadoghq.com,7,browser-intake-datadoghq.com,Telemetry / monitoring,Datadog browser intake,Telemetry and error reporting
+Shields Standard,perplexity,frontend-cdn.perplexity.ai,1,frontend-cdn.perplexity.ai,First-party CDN,Perplexity frontend resources,CDN and static resources
+Shields Standard,perplexity,pplx-next-static-public.perplexity.ai,298,pplx-next-static-public.perplexity.ai,First-party CDN,Perplexity static resources,CDN and static resources
+Shields Standard,perplexity,t0.gstatic.com,2,t0.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Standard,perplexity,t1.gstatic.com,2,t1.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Standard,perplexity,t2.gstatic.com,3,t2.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Standard,perplexity,t3.gstatic.com,5,t3.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Standard,perplexity,www.google.com,12,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+Shields Standard,perplexity,www.perplexity.ai,44,www.perplexity.ai,First-party application,Perplexity service,First-party application and infrastructure
+Shields Standard,qwen_chat,aplus.qwen.ai,36,aplus.qwen.ai,Platform-associated service,Qwen-associated subdomain; exact function unverified.,First-party application and infrastructure
+Shields Standard,qwen_chat,chat.qwen.ai,10,chat.qwen.ai,First-party application,Qwen Chat service,First-party application and infrastructure
+Shields Standard,qwen_chat,g.alicdn.com,24,g.alicdn.com,CDN / static resources,Alibaba CDN,CDN and static resources
+Shields Aggressive,chatgpt,chatgpt.com,35,chatgpt.com,First-party application,ChatGPT service domain,First-party application and infrastructure
+Shields Aggressive,genspark,cdn-static.genspark.ai,454,cdn-static.genspark.ai,First-party CDN,Genspark static content,CDN and static resources
+Shields Aggressive,genspark,westus2-2.in.applicationinsights.azure.com,7,westus2-2.in.applicationinsights.azure.com,Telemetry / monitoring,Azure Application Insights,Telemetry and error reporting
+Shields Aggressive,genspark,www.genspark.ai,31,www.genspark.ai,First-party application,Genspark service,First-party application and infrastructure
+Shields Aggressive,genspark,www.google.com,2,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+Shields Aggressive,google_gemini,gemini.google.com,10,gemini.google.com,First-party application,Google Gemini,First-party application and infrastructure
+Shields Aggressive,google_gemini,gemini.gstatic.com,5,gemini.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Aggressive,google_gemini,geminiweb-pa.clients6.google.com,6,geminiweb-pa.clients6.google.com,Google service infrastructure,Exact function unverified,Other external services
+Shields Aggressive,google_gemini,play.google.com,7,play.google.com,Google service,Exact function in this experiment unverified,Other external services
+Shields Aggressive,google_gemini,signaler-pa.clients6.google.com,1,signaler-pa.clients6.google.com,Google service infrastructure,Exact function unverified,Other external services
+Shields Aggressive,manus,[LOCAL: blob],1,,Local browser resource,,
+Shields Aggressive,manus,api.manus.im,23,api.manus.im,First-party application,Manus API,First-party application and infrastructure
+Shields Aggressive,manus,api2.amplitude.com,3,api2.amplitude.com,Analytics,Amplitude analytics API,"Analytics, advertising and attribution"
+Shields Aggressive,manus,assets.manuscdn.com,7,assets.manuscdn.com,First-party CDN,Manus assets,CDN and static resources
+Shields Aggressive,manus,files.manuscdn.com,5,files.manuscdn.com,First-party CDN,Manus file resources,CDN and static resources
+Shields Aggressive,manus,o4504656275570688.ingest.us.sentry.io,2,o4504656275570688.ingest.us.sentry.io,Error reporting,Sentry ingestion endpoint,Telemetry and error reporting
+Shields Aggressive,manus,private-us-east-1.manuscdn.com,1,private-us-east-1.manuscdn.com,First-party CDN,Manus CDN subdomain,CDN and static resources
+Shields Aggressive,perplexity,browser-intake-datadoghq.com,3,browser-intake-datadoghq.com,Telemetry / monitoring,Datadog browser intake,Telemetry and error reporting
+Shields Aggressive,perplexity,frontend-cdn.perplexity.ai,1,frontend-cdn.perplexity.ai,First-party CDN,Perplexity frontend resources,CDN and static resources
+Shields Aggressive,perplexity,pplx-next-static-public.perplexity.ai,11,pplx-next-static-public.perplexity.ai,First-party CDN,Perplexity static resources,CDN and static resources
+Shields Aggressive,perplexity,t0.gstatic.com,1,t0.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Aggressive,perplexity,t1.gstatic.com,5,t1.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Aggressive,perplexity,t2.gstatic.com,5,t2.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Aggressive,perplexity,t3.gstatic.com,4,t3.gstatic.com,Google static resources,Google-hosted resources,CDN and static resources
+Shields Aggressive,perplexity,www.google.com,15,www.google.com,Google service infrastructure,Exact function may vary by request,Other external services
+Shields Aggressive,perplexity,www.perplexity.ai,43,www.perplexity.ai,First-party application,Perplexity service,First-party application and infrastructure
+Shields Aggressive,qwen_chat,aplus.qwen.ai,39,aplus.qwen.ai,Platform-associated service,Qwen-associated subdomain; exact function unverified.,First-party application and infrastructure
+Shields Aggressive,qwen_chat,chat.qwen.ai,10,chat.qwen.ai,First-party application,Qwen Chat service,First-party application and infrastructure
+Shields Aggressive,qwen_chat,g.alicdn.com,24,g.alicdn.com,CDN / static resources,Alibaba CDN,CDN and static resources

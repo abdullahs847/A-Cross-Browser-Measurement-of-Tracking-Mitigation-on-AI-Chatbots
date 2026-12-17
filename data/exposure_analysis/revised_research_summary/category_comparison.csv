@@ -1,0 +1,8 @@
+broad_category,Baseline,ETP Standard,ETP Strict,Shields Aggressive,Shields Standard
+"Analytics, advertising and attribution",6.38,4.26,4.01,0.39,0.37
+CDN and static resources,61.37,68.64,62.25,68.73,74.68
+First-party application and infrastructure,23.59,20.16,18.64,25.1,20.72
+Other external services,6.98,4.87,4.47,4.07,2.67
+Security reporting,0.0,0.52,9.24,0.0,0.0
+Telemetry and error reporting,1.44,1.39,1.23,1.58,1.47
+Uncertain,0.24,0.17,0.15,0.0,0.0

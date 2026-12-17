@@ -1,0 +1,6 @@
+condition,browser,configuration,chatbot_experiments,completed_experiments,logged_in_experiments,network_requests,responses,failed_events,unique_domains,analytics_advertising_requests,explicit_client_block_events
+Baseline,Chrome,Baseline,6,6,6,831,812,20,38,50,0.0
+ETP Standard,Firefox,ETP Standard,6,6,6,1151,1138,18,38,46,0.0
+ETP Strict,Firefox,ETP Strict,6,6,6,1298,1286,17,41,49,0.0
+Shields Standard,Brave,Shields Standard,6,6,6,1086,1051,35,27,4,27.0
+Shields Aggressive,Brave,Shields Aggressive,6,6,6,761,731,30,27,3,22.0

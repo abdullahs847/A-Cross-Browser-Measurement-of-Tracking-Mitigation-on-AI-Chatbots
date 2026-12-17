@@ -1,0 +1,45 @@
+domain,category,classification_note
+analytics.google.com,Analytics,Google Analytics endpoint
+analytics.tiktok.com,Analytics / advertising,TikTok analytics endpoint
+api.manus.im,First-party application,Manus API
+api2.amplitude.com,Analytics,Amplitude analytics API
+aplus.qwen.ai,Platform-associated service,Qwen-associated subdomain; exact function unverified.
+assets.manuscdn.com,First-party CDN,Manus assets
+bat.bing.com,Analytics / advertising,Microsoft/Bing tracking endpoint
+browser-intake-datadoghq.com,Telemetry / monitoring,Datadog browser intake
+cdn-static.genspark.ai,First-party CDN,Genspark static content
+chat.qwen.ai,First-party application,Qwen Chat service
+chatgpt.com,First-party application,ChatGPT service domain
+csp-reporting.cloudflare.com,Security reporting,CSP reporting endpoint
+files.manuscdn.com,First-party CDN,Manus file resources
+fonts.gstatic.com,Google static resources,Google Fonts resources
+frontend-cdn.perplexity.ai,First-party CDN,Perplexity frontend resources
+g.alicdn.com,CDN / static resources,Alibaba CDN
+gemini.google.com,First-party application,Google Gemini
+gemini.gstatic.com,Google static resources,Google-hosted resources
+geminiweb-pa.clients6.google.com,Google service infrastructure,Exact function unverified
+googleads.g.doubleclick.net,Advertising,Google advertising infrastructure
+mpc-pilot-3-s6uit34pua-ew.a.run.app,Other / uncertain,Google Cloud Run hostname; function unverified
+o4504656275570688.ingest.us.sentry.io,Error reporting,Sentry ingestion endpoint
+pixels.spotify.com,Analytics / advertising,Spotify pixel endpoint; exact use unverified
+play.google.com,Google service,Exact function in this experiment unverified
+pplx-next-static-public.perplexity.ai,First-party CDN,Perplexity static resources
+private-us-east-1.manuscdn.com,First-party CDN,Manus CDN subdomain
+px.ads.linkedin.com,Advertising / analytics,LinkedIn Insight endpoint
+sdk-api-v1.singular.net,Analytics / attribution,Singular SDK endpoint
+signaler-pa.clients6.google.com,Google service infrastructure,Exact function unverified
+t.genspark.ai,Platform-associated service,Genspark-associated subdomain; exact function unverified.
+t0.gstatic.com,Google static resources,Google-hosted resources
+t1.gstatic.com,Google static resources,Google-hosted resources
+t2.gstatic.com,Google static resources,Google-hosted resources
+t3.gstatic.com,Google static resources,Google-hosted resources
+westus2-2.in.applicationinsights.azure.com,Telemetry / monitoring,Azure Application Insights
+www.facebook.com,Advertising / tracking,Meta endpoint; /tr/ POST requests observed in Manus captures; exact data use unverified.
+www.genspark.ai,First-party application,Genspark service
+www.google-analytics.com,Analytics,Google Analytics endpoint
+www.google.com,Google service infrastructure,Exact function may vary by request
+www.google.com.pk,Google service infrastructure,Exact function unverified
+www.googleadservices.com,Advertising,Google advertising services
+www.googletagmanager.com,Tag management,Google Tag Manager
+www.gstatic.com,Google static resources,Google-hosted resources
+www.perplexity.ai,First-party application,Perplexity service

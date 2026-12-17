@@ -1,0 +1,111 @@
+condition,chatbot,broad_category,request_count,total_requests,percentage
+Baseline,chatgpt,First-party application and infrastructure,35,35,100.0
+Baseline,genspark,"Analytics, advertising and attribution",34,559,6.08
+Baseline,genspark,CDN and static resources,454,559,81.22
+Baseline,genspark,First-party application and infrastructure,42,559,7.51
+Baseline,genspark,Other external services,20,559,3.58
+Baseline,genspark,Telemetry and error reporting,7,559,1.25
+Baseline,genspark,Uncertain,2,559,0.36
+Baseline,google_gemini,"Analytics, advertising and attribution",13,50,26.0
+Baseline,google_gemini,CDN and static resources,5,50,10.0
+Baseline,google_gemini,First-party application and infrastructure,8,50,16.0
+Baseline,google_gemini,Other external services,24,50,48.0
+Baseline,manus,"Analytics, advertising and attribution",4,29,13.79
+Baseline,manus,CDN and static resources,2,29,6.9
+Baseline,manus,First-party application and infrastructure,21,29,72.41
+Baseline,manus,Telemetry and error reporting,2,29,6.9
+Baseline,perplexity,"Analytics, advertising and attribution",1,85,1.18
+Baseline,perplexity,CDN and static resources,25,85,29.41
+Baseline,perplexity,First-party application and infrastructure,43,85,50.59
+Baseline,perplexity,Other external services,13,85,15.29
+Baseline,perplexity,Telemetry and error reporting,3,85,3.53
+Baseline,qwen_chat,"Analytics, advertising and attribution",1,73,1.37
+Baseline,qwen_chat,CDN and static resources,24,73,32.88
+Baseline,qwen_chat,First-party application and infrastructure,47,73,64.38
+Baseline,qwen_chat,Other external services,1,73,1.37
+ETP Standard,chatgpt,First-party application and infrastructure,70,70,100.0
+ETP Standard,genspark,"Analytics, advertising and attribution",33,560,5.89
+ETP Standard,genspark,CDN and static resources,447,560,79.82
+ETP Standard,genspark,First-party application and infrastructure,45,560,8.04
+ETP Standard,genspark,Other external services,20,560,3.57
+ETP Standard,genspark,Security reporting,6,560,1.07
+ETP Standard,genspark,Telemetry and error reporting,7,560,1.25
+ETP Standard,genspark,Uncertain,2,560,0.36
+ETP Standard,google_gemini,"Analytics, advertising and attribution",9,46,19.57
+ETP Standard,google_gemini,CDN and static resources,6,46,13.04
+ETP Standard,google_gemini,First-party application and infrastructure,8,46,17.39
+ETP Standard,google_gemini,Other external services,23,46,50.0
+ETP Standard,manus,"Analytics, advertising and attribution",4,27,14.81
+ETP Standard,manus,CDN and static resources,2,27,7.41
+ETP Standard,manus,First-party application and infrastructure,19,27,70.37
+ETP Standard,manus,Telemetry and error reporting,2,27,7.41
+ETP Standard,perplexity,"Analytics, advertising and attribution",2,377,0.53
+ETP Standard,perplexity,CDN and static resources,311,377,82.49
+ETP Standard,perplexity,First-party application and infrastructure,45,377,11.94
+ETP Standard,perplexity,Other external services,12,377,3.18
+ETP Standard,perplexity,Telemetry and error reporting,7,377,1.86
+ETP Standard,qwen_chat,"Analytics, advertising and attribution",1,71,1.41
+ETP Standard,qwen_chat,CDN and static resources,24,71,33.8
+ETP Standard,qwen_chat,First-party application and infrastructure,45,71,63.38
+ETP Standard,qwen_chat,Other external services,1,71,1.41
+ETP Strict,chatgpt,First-party application and infrastructure,70,70,100.0
+ETP Strict,genspark,"Analytics, advertising and attribution",35,684,5.12
+ETP Strict,genspark,CDN and static resources,454,684,66.37
+ETP Strict,genspark,First-party application and infrastructure,45,684,6.58
+ETP Strict,genspark,Other external services,20,684,2.92
+ETP Strict,genspark,Security reporting,120,684,17.54
+ETP Strict,genspark,Telemetry and error reporting,8,684,1.17
+ETP Strict,genspark,Uncertain,2,684,0.29
+ETP Strict,google_gemini,"Analytics, advertising and attribution",8,50,16.0
+ETP Strict,google_gemini,CDN and static resources,6,50,12.0
+ETP Strict,google_gemini,First-party application and infrastructure,11,50,22.0
+ETP Strict,google_gemini,Other external services,25,50,50.0
+ETP Strict,manus,"Analytics, advertising and attribution",6,45,13.33
+ETP Strict,manus,CDN and static resources,13,45,28.89
+ETP Strict,manus,First-party application and infrastructure,24,45,53.33
+ETP Strict,manus,Telemetry and error reporting,2,45,4.44
+ETP Strict,perplexity,"Analytics, advertising and attribution",2,379,0.53
+ETP Strict,perplexity,CDN and static resources,311,379,82.06
+ETP Strict,perplexity,First-party application and infrastructure,48,379,12.66
+ETP Strict,perplexity,Other external services,12,379,3.17
+ETP Strict,perplexity,Telemetry and error reporting,6,379,1.58
+ETP Strict,qwen_chat,"Analytics, advertising and attribution",1,70,1.43
+ETP Strict,qwen_chat,CDN and static resources,24,70,34.29
+ETP Strict,qwen_chat,First-party application and infrastructure,44,70,62.86
+ETP Strict,qwen_chat,Other external services,1,70,1.43
+Shields Aggressive,chatgpt,First-party application and infrastructure,35,35,100.0
+Shields Aggressive,genspark,CDN and static resources,454,494,91.9
+Shields Aggressive,genspark,First-party application and infrastructure,31,494,6.28
+Shields Aggressive,genspark,Other external services,2,494,0.4
+Shields Aggressive,genspark,Telemetry and error reporting,7,494,1.42
+Shields Aggressive,google_gemini,CDN and static resources,5,29,17.24
+Shields Aggressive,google_gemini,First-party application and infrastructure,10,29,34.48
+Shields Aggressive,google_gemini,Other external services,14,29,48.28
+Shields Aggressive,manus,"Analytics, advertising and attribution",3,42,7.14
+Shields Aggressive,manus,CDN and static resources,13,42,30.95
+Shields Aggressive,manus,First-party application and infrastructure,23,42,54.76
+Shields Aggressive,manus,Telemetry and error reporting,2,42,4.76
+Shields Aggressive,perplexity,CDN and static resources,27,88,30.68
+Shields Aggressive,perplexity,First-party application and infrastructure,43,88,48.86
+Shields Aggressive,perplexity,Other external services,15,88,17.05
+Shields Aggressive,perplexity,Telemetry and error reporting,3,88,3.41
+Shields Aggressive,qwen_chat,CDN and static resources,24,73,32.88
+Shields Aggressive,qwen_chat,First-party application and infrastructure,49,73,67.12
+Shields Standard,chatgpt,First-party application and infrastructure,71,71,100.0
+Shields Standard,genspark,CDN and static resources,458,502,91.24
+Shields Standard,genspark,First-party application and infrastructure,32,502,6.37
+Shields Standard,genspark,Other external services,5,502,1.0
+Shields Standard,genspark,Telemetry and error reporting,7,502,1.39
+Shields Standard,google_gemini,CDN and static resources,5,25,20.0
+Shields Standard,google_gemini,First-party application and infrastructure,8,25,32.0
+Shields Standard,google_gemini,Other external services,12,25,48.0
+Shields Standard,manus,"Analytics, advertising and attribution",4,44,9.09
+Shields Standard,manus,CDN and static resources,13,44,29.55
+Shields Standard,manus,First-party application and infrastructure,24,44,54.55
+Shields Standard,manus,Telemetry and error reporting,2,44,4.55
+Shields Standard,perplexity,CDN and static resources,311,374,83.16
+Shields Standard,perplexity,First-party application and infrastructure,44,374,11.76
+Shields Standard,perplexity,Other external services,12,374,3.21
+Shields Standard,perplexity,Telemetry and error reporting,7,374,1.87
+Shields Standard,qwen_chat,CDN and static resources,24,70,34.29
+Shields Standard,qwen_chat,First-party application and infrastructure,46,70,65.71
