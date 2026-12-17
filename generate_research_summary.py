@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 BASE = Path("data/analysis")
-OUTPUT = Path("data/research_summary")
+OUTPUT = Path("data/exposure_analysis/revised_research_summary")
 OUTPUT.mkdir(parents=True, exist_ok=True)
 
 REQUIRED = [
@@ -26,7 +26,9 @@ def load(filename):
 # Load finalized analysis data
 conditions = load("consolidated_condition_results.csv")
 chatbots = load("chatbot_condition_comparison_final.csv")
-categories = load("category_percentage_summary.csv")
+categories = pd.read_csv(
+    Path("data/exposure_analysis/revised_analysis/revised_category_percentage_summary.csv")
+)
 chatbot_overall = load("chatbot_overall_summary.csv")
 blocked = load("explicit_blocked_requests.csv")
 failures = load("failed_request_details.csv")

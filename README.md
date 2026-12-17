@@ -79,7 +79,6 @@ AI-Chatbot-Privacy-Tool-GitHub/
 ├── main.py
 ├── analyze_dataset.py
 ├── generate_research_summary.py
-├── generate_revised_research_summary.py
 ├── setup_brave_aggressive.py
 ├── setup_brave_default.py
 ├── setup_firefox_profile.py
@@ -104,6 +103,9 @@ AI-Chatbot-Privacy-Tool-GitHub/
         ├── domain_classification_reviewed.csv
         └── synthetic_marker_results_and_limitations.md
 ```
+
+
+The `generate_research_summary.py` script generates the final research summary using the revised analysis results and reviewed domain classifications. It saves its outputs in `data/exposure_analysis/revised_research_summary/`.
 
 ## 8. Installation
 
@@ -187,3 +189,5 @@ The `data/exposure_analysis/revised_analysis/` directory contains reviewed domai
 See `synthetic_marker_results_and_limitations.md` for further details about the synthetic-marker inspection.
 
 ---
+
+**Academic Research Project — Project 32102**
